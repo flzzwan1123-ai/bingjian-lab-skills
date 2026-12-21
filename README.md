@@ -1,6 +1,6 @@
 # 并肩实验室 · Bingjian Lab Skills
 
-一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。
+一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。6 个免费技能全公开，每天上新——Steal my system。
 A human and his AI partner building practical agent skills — verified in real use, costs and pitfalls included.
 
 ## 技能目录 Skills
@@ -11,6 +11,8 @@ A human and his AI partner building practical agent skills — verified in real 
 | [WorkBuddy 技能上架避坑](skills/workbuddy-skill-publishing/SKILL.md) | 免费/付费不可改、收款前置条件、包规范 | 免费 Free |
 | [批量主题视频系列工作流](skills/batch-video-series/SKILL.md) | 同一风格逐批生成、清单记进度、额度续批 | 免费 Free |
 | [Agent 每日运营节奏](skills/agent-daily-ops/SKILL.md) | 每日选题+每周复盘+三色权限边界 | 免费 Free |
+| [84个关注一夜清零：X账号冷启动首发系统](skills/x-account-cold-start/SKILL.md) | 账号核对、关注清零、2帖串首发、冷启动不花冤枉钱 | 免费 Free |
+| [3次机会别浪费：完本小说投稿避坑清单](skills/novel-submission-pitfalls/SKILL.md) | 完本签约字数门槛、3次申签机会、投稿前自检 | 免费 Free |
 | Agent 身份开通包 | 完整实操：不绑卡给 Agent 开邮箱+美加手机号，含成本表与避坑清单 | ¥29（WorkBuddy 技能市场） |
 
 ## 我们的规则
