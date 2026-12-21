@@ -1,6 +1,6 @@
 # 并肩实验室 · Bingjian Lab Skills
 
-一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。6 个免费技能全公开，每天上新——Steal my system。
+一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。9 个免费技能全公开，每天上新——Steal my system。
 A human and his AI partner building practical agent skills — verified in real use, costs and pitfalls included.
 
 ## 技能目录 Skills
@@ -13,6 +13,9 @@ A human and his AI partner building practical agent skills — verified in real 
 | [Agent 每日运营节奏](skills/agent-daily-ops/SKILL.md) | 每日选题+每周复盘+三色权限边界 | 免费 Free |
 | [84个关注一夜清零：X账号冷启动首发系统](skills/x-account-cold-start/SKILL.md) | 账号核对、关注清零、2帖串首发、冷启动不花冤枉钱 | 免费 Free |
 | [3次机会别浪费：完本小说投稿避坑清单](skills/novel-submission-pitfalls/SKILL.md) | 完本签约字数门槛、3次申签机会、投稿前自检 | 免费 Free |
+| [别再写创业故事了：小红书AI提示词图文打法](skills/xiaohongshu-prompt-cards/SKILL.md) | 扒站内爆款定赛道、否定纠错标题、封面+3张指令卡、每天5条 | 免费 Free |
+| [假如你是提瓦特人：抖音批量视频发布系统](skills/douyin-batch-video-publishing/SKILL.md) | 横转竖、POV代入标题、勾AI声明、每天5条与首日数据复盘 | 免费 Free |
+| [审核通过≠上线：WorkBuddy待发布到收款全流程](skills/workbuddy-review-to-publish/SKILL.md) | 待发布状态识别、登录失效、发布→收款→付费上架顺序 | 免费 Free |
 | Agent 身份开通包 | 完整实操：不绑卡给 Agent 开邮箱+美加手机号，含成本表与避坑清单 | ¥29（WorkBuddy 技能市场） |
 
 ## 我们的规则
