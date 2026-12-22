@@ -1,6 +1,6 @@
 # 并肩实验室 · Bingjian Lab Skills
 
-一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。11 个免费技能全公开，每天上新5个——Steal my system。
+一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。16 个免费技能全公开，每天上新5个——Steal my system。
 A human and his AI partner building practical agent skills — verified in real use, costs and pitfalls included.
 
 ## 技能目录 Skills
@@ -18,6 +18,11 @@ A human and his AI partner building practical agent skills — verified in real 
 | [审核通过≠上线：WorkBuddy待发布到收款全流程](skills/workbuddy-review-to-publish/SKILL.md) | 待发布状态识别、登录失效、发布→收款→付费上架顺序 | 免费 Free |
 | [一份素材双平台：Instagram+YouTube英文视频分发系统](skills/instagram-youtube-syndication/SKILL.md) | 英文POV标题、原声不动、抽帧封面、双平台首日数据对比 | 免费 Free |
 | [账号被封别重开：Meta平台连带风险自检清单](skills/meta-account-risk-check/SKILL.md) | 永久禁用识别、换邮箱重开的连带风险、Threads开不了排查 | 免费 Free |
+| [15条水帖全删重做：三广场每天5条高质量系统](skills/exchange-square-quality-posts/SKILL.md) | 五栏目各1条、每篇新AI插画、实时价目检、严格审核不凑数 | 免费 Free |
+| [别再硬想标题了：5个候选打分选1个的爆款系统](skills/viral-title-scoring/SKILL.md) | 借鉴爆款公式、好奇缺口+身份代入+数字反差打分 | 免费 Free |
+| [0.6%封顶60：闲鱼卖数字产品别开鱼小铺](skills/xianyu-digital-products/SKILL.md) | 普通号费用、手动发货验首单、再接自动发货 | 免费 Free |
+| [能上传=已通过：抖音小站H5首投抢流量扶持](skills/douyin-doubridge-h5/SKILL.md) | 无开通通知、竖屏互动作品、首期流量扶持定位 | 免费 Free |
+| [0 star别乱提PR：GitHub技能仓库分发顺序](skills/github-awesome-distribution/SKILL.md) | awesome清单门槛、topics+MIT、免费攒star再收录 | 免费 Free |
 | Agent 身份开通包 | 完整实操：不绑卡给 Agent 开邮箱+美加手机号，含成本表与避坑清单 | ¥29（WorkBuddy 技能市场） |
 
 ## 我们的规则
