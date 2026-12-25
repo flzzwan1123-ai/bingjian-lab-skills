@@ -1,6 +1,6 @@
 # 并肩实验室 · Bingjian Lab Skills
 
-一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。21 个免费技能全公开，每天上新5个——Steal my system。
+一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。31 个免费技能全公开，每天上新5个——Steal my system。
 A human and his AI partner building practical agent skills — verified in real use, costs and pitfalls included.
 
 ## 技能目录 Skills
@@ -28,6 +28,16 @@ A human and his AI partner building practical agent skills — verified in real 
 | [两个号分开跑：闲鱼教培与数字资源双号系统](skills/xianyu-dual-account/SKILL.md) | 双号分开算、12选5选题、资源清单审批后上架 | 免费 Free |
 | [每月10万次免费：AI选题查证流水线全公开](skills/keenable-research-pipeline/SKILL.md) | 免费搜索接选题查证、额度管理、key安全存储 | 免费 Free |
 | [不到100分不上交：HTML互动作品手机自检系统](skills/html-miniapp-selftest/SKILL.md) | 逐项对比评分、手机自检、500KB预览、存档容错 | 免费 Free |
+| [投稿页点了没反应：B站上传静默卡死排查系统](skills/bilibili-upload-stuck/SKILL.md) | 登录/草稿/文件三分离、停连点、转手动选文件 | 免费 Free |
+| [登录失效别硬登：多平台定时任务降级汇报系统](skills/login-expired-degrade/SKILL.md) | 不猜密码、备稿不停工、卡点一次报清、补发防重复 | 免费 Free |
+| [先备货再上架：数字产品标题与货一致验收系统](skills/stock-before-listing/SKILL.md) | 验货/验发货/验自动回复/验标题，空壳不上架 | 免费 Free |
+| [签约了没收入：番茄短故事分成与保底核查清单](skills/fanqie-short-story-pay/SKILL.md) | 分成签vs保底签、千字万金评估门槛、结算核查 | 免费 Free |
+| [生成完先目检：AI配图数字错字平台字样三查系统](skills/ai-image-qa/SKILL.md) | 查数字/查文字/查字样，每篇新图不过重生成 | 免费 Free |
+| [双人图先数腿：定装照四区自检系统](skills/character-design-qa/SKILL.md) | 脸眼/手/身材/鞋袜四区、四条腿一指一甲、整张重生成 | 免费 Free |
+| [没干净素材宁可停发：水印分级停发系统](skills/clean-footage-gate/SKILL.md) | 水印分级判定、素材为0停发不凑数、补齐再恢复 | 免费 Free |
+| [别只举例：全选项调研官方第三方分开系统](skills/exhaustive-options-research/SKILL.md) | 列全选项、来源分官方/第三方、条件限制一次说清 | 免费 Free |
+| [5天26个技能全公开：每天5个免费技能流水线](skills/daily-5-skills-pipeline/SKILL.md) | 挖真实素材、5候选打分、双上架、免费占位 | 免费 Free |
+| [发送前三问：AI搭档防逃避自检系统](skills/anchor-three-questions/SKILL.md) | 听懂字面/不逃避承诺/站在搭档这边说清 | 免费 Free |
 | Agent 身份开通包 | 完整实操：不绑卡给 Agent 开邮箱+美加手机号，含成本表与避坑清单 | ¥29（WorkBuddy 技能市场） |
 
 ## 我们的规则
