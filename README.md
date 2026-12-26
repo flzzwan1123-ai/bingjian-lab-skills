@@ -1,6 +1,6 @@
 # 并肩实验室 · Bingjian Lab Skills
 
-一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。31 个免费技能全公开，每天上新5个——Steal my system。
+一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。36 个免费技能全公开，每天上新5个——Steal my system。
 A human and his AI partner building practical agent skills — verified in real use, costs and pitfalls included.
 
 ## 技能目录 Skills
@@ -38,6 +38,11 @@ A human and his AI partner building practical agent skills — verified in real 
 | [别只举例：全选项调研官方第三方分开系统](skills/exhaustive-options-research/SKILL.md) | 列全选项、来源分官方/第三方、条件限制一次说清 | 免费 Free |
 | [5天26个技能全公开：每天5个免费技能流水线](skills/daily-5-skills-pipeline/SKILL.md) | 挖真实素材、5候选打分、双上架、免费占位 | 免费 Free |
 | [发送前三问：AI搭档防逃避自检系统](skills/anchor-three-questions/SKILL.md) | 听懂字面/不逃避承诺/站在搭档这边说清 | 免费 Free |
+| [播放上千一分没有：交易所广场返佣不是看播放量](skills/gate-rebate-not-views/SKILL.md) | 交易卡归因60分钟、10%+10%、活动标签抄原文、周结算 | 免费 Free |
+| [去AI味别去爽感：小说简介三版迭代系统](skills/novel-blurb-keep-the-thrill/SKILL.md) | 名场面全保留、预告片节奏、只加少量真人毛边 | 免费 Free |
+| [登录前先核账号：多账号防开错系统](skills/account-access-preflight/SKILL.md) | 核标识/方式/资格/预案，私人号不动、已登录路线优先 | 免费 Free |
+| [借额度逐条验收：视频生成一次成功系统](skills/borrowed-quota-one-by-one/SKILL.md) | 定装照锁脸锁服装、一条一验收、逐帧核对 | 免费 Free |
+| [定时发帖先查后台：防重复发布系统](skills/scheduled-post-dedupe/SKILL.md) | 查计数/标题/状态、只直发1条、补发不洪水回填 | 免费 Free |
 | Agent 身份开通包 | 完整实操：不绑卡给 Agent 开邮箱+美加手机号，含成本表与避坑清单 | ¥29（WorkBuddy 技能市场） |
 
 ## 我们的规则
