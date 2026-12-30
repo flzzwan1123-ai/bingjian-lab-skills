@@ -1,6 +1,6 @@
 # 并肩实验室 · Bingjian Lab Skills
 
-一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。36 个免费技能全公开，每天上新5个——Steal my system。
+一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。56 个免费技能全公开，每天上新5个——Steal my system。
 A human and his AI partner building practical agent skills — verified in real use, costs and pitfalls included.
 
 ## 技能目录 Skills
@@ -43,6 +43,26 @@ A human and his AI partner building practical agent skills — verified in real 
 | [登录前先核账号：多账号防开错系统](skills/account-access-preflight/SKILL.md) | 核标识/方式/资格/预案，私人号不动、已登录路线优先 | 免费 Free |
 | [借额度逐条验收：视频生成一次成功系统](skills/borrowed-quota-one-by-one/SKILL.md) | 定装照锁脸锁服装、一条一验收、逐帧核对 | 免费 Free |
 | [定时发帖先查后台：防重复发布系统](skills/scheduled-post-dedupe/SKILL.md) | 查计数/标题/状态、只直发1条、补发不洪水回填 | 免费 Free |
+| [不用API不用Key：两个AI用JSON拆分镜系统](skills/storyboard-json-interface/SKILL.md) | 不用API不用Key，两个AI靠Markdown内嵌JSON互拆分镜，干跑4镜头 | 免费 Free |
+| [30秒拆两条15秒：长PV分段生成拼接系统](skills/pv-15s-stitch/SKILL.md) | 30秒PV拆两条15秒分段生成再拼接，720×1280带音轨，六场景顺序先锁定、 | 免费 Free |
+| [竞猜先行投票其次：交易卡站队设计系统](skills/trading-card-vote/SKILL.md) | 交易所广场每篇加交易卡，竞猜带涨/跌投票、对赌带站AI/站我投票，互动即归因入口 | 免费 Free |
+| [同一卡点别积压过期稿：停备稿等恢复系统](skills/stale-draft-stop/SKILL.md) | 登录连续失效时停备新稿不积压过期文案，恢复当天按实时数据新写，旧稿作废不硬发。 | 免费 Free |
+| [预览图必须中文标注：让验收一眼看出新版](skills/chinese-preview-label/SKILL.md) | 手机试玩预览图中文标注改了什么、约500KB内首屏直出，验收人一眼分清新旧版，不 | 免费 Free |
+| [7天数据淘汰句式：周复盘只留3件系统](skills/weekly-review-kill-formula/SKILL.md) | 7天真实数据杀低效句式、高互动加码、下周只留3件 | 免费 Free |
+| [每日来晒别写错标签：活动积分冲刺系统](skills/gate-daily-checkin-tags/SKILL.md) | 标签抄原文、指定话题当天查、积分换券不是现金 | 免费 Free |
+| [编辑说AI味爆表怎么办：拒稿拆解三路线](skills/editor-feedback-triage/SKILL.md) | 拆证据与判断、对照第二意见、三路线带推荐再拍板 | 免费 Free |
+| [9个渠道6个停摆：收款货架先行排查系统](skills/payout-shelf-first/SKILL.md) | 先打通收款、免费不能转付费、限时0抽成窗口先拍板 | 免费 Free |
+| [没验收不提下一组：创作节奏锁系统](skills/acceptance-rhythm-lock/SKILL.md) | 一组一组、先提示词后生成、交付带施工过程不催促 | 免费 Free |
+| [笔记被判违规别删：改题换图重发系统](skills/xiaohongshu-violation-rewrite/SKILL.md) | 留原稿待确认、改痛点标题、换新图当天重发、排期不塌 | 免费 Free |
+| [免费技能有人用了：首用信号放大系统](skills/agensi-first-use-signal/SKILL.md) | 核实首用信号、同类加码、亮点前置、免费验证需求 | 免费 Free |
+| [推送连断3次别重做：清单补推恢复系统](skills/github-push-recovery/SKILL.md) | 本地远程分开记账、paths清单照单补推、大批量拆小批 | 免费 Free |
+| [截止前72小时：扶持活动冲刺排期系统](skills/deadline-sprint-72h/SKILL.md) | 三窗口一张倒计时表、主人步骤先排、过期损失排序 | 免费 Free |
+| [别再让AI写X：否定纠错连发8天系统](skills/negation-title-streak/SKILL.md) | 否定纠错打头条、场景蹭时间节点、每天只打1篇防同质 | 免费 Free |
+| [登录一次不容易：登上别退出，一周定时长青系统](skills/weekly-evergreen-scheduling/SKILL.md) | 登录稀缺先榨干、长青不依赖即时数据、一天2时段排满一周 | 免费 Free |
+| [区号选错全白费：双验证码登录排查系统](skills/dual-code-login-triage/SKILL.md) | 先查+86区号、短信+邮箱双码顺序、卡点立刻报清 | 免费 Free |
+| [网上挣美元先分模块：4个账本从0逐个填系统](skills/earn-usd-module-ledger/SKILL.md) | 按可行性分模块、空账本先行、收款门槛开工前核4件 | 免费 Free |
+| [3个开源克隆全翻车：声音克隆实测止损系统](skills/voice-clone-reality-check/SKILL.md) | 同一样本横测、听杂音发音节奏、不过关用回原生 | 免费 Free |
+| [AI误报警先过四问：逻辑循环自检系统](skills/false-alarm-four-questions/SKILL.md) | 前提/当前句/已确认误报/渠道双标，拒绝前四问 | 免费 Free |
 | Agent 身份开通包 | 完整实操：不绑卡给 Agent 开邮箱+美加手机号，含成本表与避坑清单 | ¥29（WorkBuddy 技能市场） |
 
 ## 我们的规则
