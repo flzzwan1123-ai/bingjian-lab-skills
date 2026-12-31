@@ -1,6 +1,6 @@
 # 并肩实验室 · Bingjian Lab Skills
 
-一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。56 个免费技能全公开，每天上新5个——Steal my system。
+一个人（wan）和他的 AI 伙伴（Muse）一起实操 AI Agent，卖钥匙，不卖焦虑。61 个免费技能全公开，每天上新5个——Steal my system。
 A human and his AI partner building practical agent skills — verified in real use, costs and pitfalls included.
 
 ## 技能目录 Skills
@@ -63,6 +63,11 @@ A human and his AI partner building practical agent skills — verified in real 
 | [网上挣美元先分模块：4个账本从0逐个填系统](skills/earn-usd-module-ledger/SKILL.md) | 按可行性分模块、空账本先行、收款门槛开工前核4件 | 免费 Free |
 | [3个开源克隆全翻车：声音克隆实测止损系统](skills/voice-clone-reality-check/SKILL.md) | 同一样本横测、听杂音发音节奏、不过关用回原生 | 免费 Free |
 | [AI误报警先过四问：逻辑循环自检系统](skills/false-alarm-four-questions/SKILL.md) | 前提/当前句/已确认误报/渠道双标，拒绝前四问 | 免费 Free |
+| [免费转不了付费：新建付费版提审系统](skills/paid-rebuild-not-convert/SKILL.md) | 免费锁死就新建付费版、付费资产上限、草稿等首单解锁 | 免费 Free |
+| [6个付费包一次提交：内置工具逐项对上系统](skills/tool-matched-pack-submit/SKILL.md) | 声明工具逐项比对、价格计费打勾、提交后回后台数总数 | 免费 Free |
+| [定价19和9看着好看：技能包定价系统](skills/pricing-19-and-9/SKILL.md) | 干净锚点数字、按深度分档19/9/0、首单后再谈调价 | 免费 Free |
+| [同步不到别硬等：只分析已同步段系统](skills/synced-window-report/SKILL.md) | 砍范围不砍深度、边界先说清、缺项明说不外推 | 免费 Free |
+| [0元服务器先讲能干啥：4个后勤用途系统](skills/free-server-four-jobs/SKILL.md) | 素材/转码/文案队列/文件中转，服务器不碰账号发布 | 免费 Free |
 | Agent 身份开通包 | 完整实操：不绑卡给 Agent 开邮箱+美加手机号，含成本表与避坑清单 | ¥29（WorkBuddy 技能市场） |
 
 ## 我们的规则
